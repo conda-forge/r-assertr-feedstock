@@ -3,7 +3,7 @@
 
 package:
   name: r-assertr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3d0aa1b08521985f343245fa4307000576fbc828f2ba75377000ecd98f6b8d88
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
